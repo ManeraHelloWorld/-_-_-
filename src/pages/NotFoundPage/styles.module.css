@@ -1,0 +1,38 @@
+.notFound h1 {
+  font-family: MontserratClassic, Montserrat, sans-serif;
+}
+
+.notFound {
+  text-align: center;
+  margin-top: var(--space);
+}
+
+.code {
+  height: min(34vw, 270px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: min(2vw, 16px);
+  margin-bottom: 32px;
+}
+
+.code img {
+  height: 91.07%;
+  width: auto;
+}
+
+.code .cactus {
+  height: 100%;
+  width: min(37.78vw, 300px);
+  object-fit: cover;
+  object-position: center 56.67%;
+}
+
+.notFound p {
+  margin: 16px 0 32px;
+  color: var(--gray);
+}
+
+.notFound a {
+  padding: 0 56px;
+}

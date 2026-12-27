@@ -1,0 +1,140 @@
+.card {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.photo {
+  grid-area: 1 / 1;
+  position: relative;
+  border-bottom: 1px solid var(--border);
+}
+
+.photo img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 314 / 282;
+  object-fit: cover;
+}
+
+.badge {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  letter-spacing: 0.03em;
+  color: white;
+  background: var(--green);
+  font-weight: 600;
+  padding: 4px 8px;
+  border-radius: 6px;
+}
+
+.info {
+  padding: 20px 31px 31px;
+}
+
+.name {
+  font: inherit;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.name a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+
+.name a:focus-visible::after {
+  outline: 2px solid var(--green);
+  outline-offset: -2px;
+  border-radius: 12px;
+}
+
+.price {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+  margin-top: 16px;
+  font-size: 40px;
+  line-height: 1.1;
+  font-weight: 600;
+}
+
+.price del {
+  font-size: 20px;
+  color: var(--gray);
+  font-weight: 500;
+}
+
+.buy {
+  z-index: 1;
+  margin: 0 15px 16px;
+  align-self: end;
+}
+
+@media (hover: hover) and (min-width: 761px) {
+  .buy {
+    grid-area: 1 / 1;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.2s;
+  }
+
+  .card:hover .buy,
+  .card:focus-within .buy {
+    opacity: 1;
+    pointer-events: auto;
+  }
+}
+
+@media (max-width: 1300px) {
+  .info {
+    padding: 16px;
+  }
+
+  .price {
+    font-size: 30px;
+    column-gap: 10px;
+  }
+
+  .price del {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 600px) {
+  .info {
+    padding: 12px 10px;
+  }
+
+  .name {
+    font-size: 16px;
+  }
+
+  .price {
+    margin-top: 8px;
+    font-size: clamp(18px, 5.6vw, 26px);
+    column-gap: 6px;
+  }
+
+  .price del {
+    font-size: 13px;
+  }
+
+  .badge {
+    top: 8px;
+    right: 8px;
+    font-size: 15px;
+    padding: 3px 6px;
+  }
+
+  .buy {
+    margin: 0 10px 10px;
+  }
+}

@@ -1,0 +1,7 @@
+.message {
+  min-height: 45vh;
+  display: grid;
+  place-content: center;
+  text-align: center;
+  gap: 20px;
+}

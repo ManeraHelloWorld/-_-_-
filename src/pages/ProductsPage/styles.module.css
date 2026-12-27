@@ -1,0 +1,13 @@
+@media (min-width: 1440px) {
+  .category {
+    position: relative;
+    top: 9px;
+    left: -10px;
+  }
+}
+
+.empty {
+  display: grid;
+  justify-items: start;
+  gap: 24px;
+}

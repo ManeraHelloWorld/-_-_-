@@ -1,0 +1,27 @@
+{
+  "name": "garden-shop",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "setup": "npm ci && npm ci --prefix backend",
+    "dev": "vite",
+    "api": "cd showcase && node ../backend/index.js",
+    "build": "vite build",
+    "preview": "vite preview",
+    "start": "npm run build && node start.js",
+    "api:original": "npm run dev --prefix backend",
+    "start:original": "vite build --mode original && node start.js --original"
+  },
+  "dependencies": {
+    "@reduxjs/toolkit": "^2.9.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-hook-form": "^7.65.0",
+    "react-redux": "^9.2.0",
+    "react-router-dom": "^7.9.4"
+  },
+  "devDependencies": {
+    "vite": "^7.2.0"
+  }
+}

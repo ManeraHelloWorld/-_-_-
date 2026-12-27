@@ -1,0 +1,9 @@
+.categories h1 {
+  margin-bottom: 40px;
+}
+
+@media (max-width: 720px) {
+  .categories h1 {
+    margin-bottom: 24px;
+  }
+}

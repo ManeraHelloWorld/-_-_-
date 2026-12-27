@@ -1,0 +1,65 @@
+.dialog {
+  width: min(548px, 92%);
+  margin: min(260px, 30vh) auto auto;
+  border: none;
+  border-radius: 12px;
+  background: var(--green);
+  color: white;
+}
+
+.dialog::backdrop {
+  background: rgba(40, 40, 40, 0.4);
+}
+
+.message {
+  position: relative;
+  padding: 32px 92px 32px 32px;
+  font-weight: 600;
+  line-height: 1.1;
+}
+
+.message button {
+  position: absolute;
+  top: 32px;
+  right: 32px;
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-content: center;
+  border: none;
+}
+
+.message button:focus-visible {
+  outline: 2px solid white;
+}
+
+.message h2 {
+  font-size: 40px;
+  font-weight: 600;
+  margin-bottom: 24px;
+}
+
+.message p + p {
+  margin-top: 16px;
+}
+
+@media (max-width: 600px) {
+  .message {
+    padding: 20px;
+    font-size: 16px;
+    line-height: 1.3;
+  }
+
+  .message h2 {
+    padding-right: 32px;
+    font-size: clamp(20px, 5.8vw, 32px);
+    margin-bottom: 16px;
+  }
+
+  .message button {
+    right: 12px;
+    top: 12px;
+    width: 34px;
+    height: 34px;
+  }
+}

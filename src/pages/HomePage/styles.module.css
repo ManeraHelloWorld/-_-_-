@@ -1,0 +1,47 @@
+.home {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space);
+}
+
+.hero {
+  background: linear-gradient(#0006, #0006), url('../../assets/garden.webp') center 63.84% / cover;
+  color: white;
+  min-height: clamp(460px, 42vw, 600px);
+  padding: clamp(56px, 5.6vw, 80px) 0;
+}
+
+.hero h1 {
+  font-family: MontserratClassic, Montserrat, sans-serif;
+  font-size: clamp(48px, 6.7vw, 96px);
+  line-height: 1.1;
+  font-weight: 700;
+  margin-bottom: 40px;
+}
+
+.hero a {
+  padding: 0 56px;
+}
+
+@media (min-width: 1433px) {
+  .hero h1 {
+    line-height: 106px;
+  }
+}
+
+@media (max-width: 720px) {
+  .hero {
+    min-height: 400px;
+    padding: 44px 0;
+    background-position: 42% center;
+  }
+
+  .hero h1 {
+    font-size: clamp(34px, 8.6vw, 52px);
+    margin-bottom: 28px;
+  }
+
+  .hero a {
+    padding: 0 36px;
+  }
+}

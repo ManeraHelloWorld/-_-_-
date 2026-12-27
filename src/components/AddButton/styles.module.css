@@ -1,0 +1,19 @@
+.add {
+  width: 100%;
+  padding: 0 8px;
+}
+
+.add[aria-disabled="true"] {
+  color: var(--dark);
+  background: white;
+  border: 1px solid var(--dark);
+  cursor: default;
+}
+
+@media (max-width: 600px) {
+  .add {
+    min-height: 44px;
+    height: 44px;
+    font-size: 16px;
+  }
+}

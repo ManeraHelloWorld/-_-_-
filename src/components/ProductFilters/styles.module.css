@@ -1,0 +1,130 @@
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px 40px;
+  margin: 40px 0;
+  font-weight: 600;
+}
+
+.range,
+.filters label {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.filters input,
+.filters select {
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  height: 36px;
+  background: white;
+  padding: 0 16px;
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--dark);
+}
+
+.range input {
+  width: 112px;
+  appearance: textfield;
+}
+
+.range input::placeholder {
+  color: var(--gray);
+}
+
+.range input::-webkit-inner-spin-button,
+.range input::-webkit-outer-spin-button {
+  appearance: none;
+}
+
+.filters input[type="checkbox"] {
+  display: grid;
+  place-items: center;
+  appearance: none;
+  width: 36px;
+  padding: 0;
+  cursor: pointer;
+}
+
+.filters input:checked {
+  background: var(--green) url('../../assets/check.svg') center no-repeat;
+  border-color: var(--green);
+}
+
+.sort {
+  position: relative;
+}
+
+.sort select {
+  width: 200px;
+  appearance: none;
+  cursor: pointer;
+}
+
+.sort::after {
+  content: "";
+  position: absolute;
+  right: 10px;
+  width: 20px;
+  height: 20px;
+  background: url('../../assets/chevron-down.svg') center no-repeat;
+  pointer-events: none;
+}
+
+.sort:has(select:open)::after {
+  background-image: url('../../assets/chevron-up.svg');
+}
+
+@supports (appearance: base-select) {
+  .sort select,
+  .sort select::picker(select) {
+    appearance: base-select;
+  }
+
+  .sort select {
+    align-items: center;
+  }
+
+  .sort select::picker-icon,
+  .sort option::checkmark {
+    display: none;
+  }
+
+  .sort select::picker(select) {
+    background: white;
+    padding: 12px 0;
+    border: 0;
+    border-radius: 6px;
+    box-shadow: 0 6px 20px #0001;
+  }
+
+  .sort option {
+    color: var(--gray);
+    padding: 2px 16px;
+  }
+
+  .sort option:checked,
+  .sort option:hover {
+    color: var(--dark);
+  }
+}
+
+@media (max-width: 760px) {
+  .filters {
+    margin: 24px 0;
+    gap: 16px;
+    font-size: 16px;
+  }
+
+  .range,
+  .filters label {
+    gap: 10px;
+  }
+
+  .range input {
+    width: 90px;
+    padding: 0 10px;
+  }
+}
